@@ -4,7 +4,7 @@ echo "Building awesome-git..."
 nix build .#default
 
 SCREEN_SIZE="1280x720"
-DISPLAY_NUM=":1"
+DISPLAY_NUM=":4"
 
 echo "Starting Xephyr on $DISPLAY_NUM..."
 
