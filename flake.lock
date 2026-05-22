@@ -3,11 +3,11 @@
     "awesome-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1763410122,
-        "narHash": "sha256-dGceJ5cAxDSUPCqXYAZgzEeC9hd7GQMYPex7nCZ8SEg=",
+        "lastModified": 1776965234,
+        "narHash": "sha256-l3fGfMEy2i4sNOvsxYFB5gsgswJPRLHk35cxQNB1tR0=",
         "owner": "awesomewm",
         "repo": "awesome",
-        "rev": "41473c05ed9e85de66ffb805d872f2737c0458b6",
+        "rev": "c104846a2cc954ce97077146e5964667c81c2165",
         "type": "github"
       },
       "original": {
