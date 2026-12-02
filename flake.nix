@@ -100,8 +100,8 @@
             '';
 
             passthru = {
-                inherit = lua
-            }
+                inherit lua;
+            };
 
             meta = with pkgs.lib; {
               description = "Highly configurable, dynamic window manager for X";
