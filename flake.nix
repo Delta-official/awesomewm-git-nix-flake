@@ -99,6 +99,10 @@
                 --prefix PATH : "${pkgs.which}/bin"
             '';
 
+            passthru = {
+                inherit = lua
+            }
+
             meta = with pkgs.lib; {
               description = "Highly configurable, dynamic window manager for X";
               homepage = "https://awesomewm.org/";
